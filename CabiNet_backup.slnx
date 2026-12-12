@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../../../../source/repos/CabiNet/CabiNet.Business/CabiNet.Business.csproj" />
+  <Project Path="../../../../../../source/repos/CabiNet/CabiNet.Data/CabiNet.Data.csproj" />
+  <Project Path="../../../../../../source/repos/CabiNet/CabiNet.Models/CabiNet.Models.csproj" />
+  <Project Path="../../../../../../source/repos/CabiNet/CabiNet.Presentation/CabiNet.Presentation.csproj" />
+</Solution>

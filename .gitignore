@@ -1,0 +1,35 @@
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Compiled files
+bin/
+obj/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
+# SQL Server local files
+*.mdf
+*.ldf
+*.bak
+
+# Sensitive information
+.env
+secrets.json
+
+# Medical data
+data/
+uploads/
+exports/
+
+# Windows
+Thumbs.db
+desktop.ini
